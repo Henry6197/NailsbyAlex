@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- French Tips with Glitter -->
+  <defs>
+    <linearGradient id="glitter1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE5E5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB6C1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#FFF0F3"/>
+  
+  <!-- Hand silhouette -->
+  <ellipse cx="200" cy="250" rx="80" ry="120" fill="#FFE0E0" opacity="0.3"/>
+  
+  <!-- Nails -->
+  <g id="nails">
+    <!-- Thumb -->
+    <ellipse cx="100" cy="200" rx="25" ry="40" fill="#FFE5E5"/>
+    <ellipse cx="100" cy="180" rx="25" ry="15" fill="white"/>
+    <circle cx="95" cy="175" r="2" fill="#FFD700"/>
+    <circle cx="105" cy="178" r="1.5" fill="#FFD700"/>
+    <circle cx="100" cy="182" r="2" fill="#FFD700"/>
+    
+    <!-- Index -->
+    <ellipse cx="160" cy="150" rx="20" ry="45" fill="#FFE5E5"/>
+    <ellipse cx="160" cy="125" rx="20" ry="15" fill="white"/>
+    <circle cx="155" cy="120" r="2" fill="#FFD700"/>
+    <circle cx="165" cy="123" r="1.5" fill="#FFD700"/>
+    <circle cx="160" cy="128" r="2" fill="#FFD700"/>
+    
+    <!-- Middle -->
+    <ellipse cx="200" cy="140" rx="20" ry="50" fill="#FFE5E5"/>
+    <ellipse cx="200" cy="115" rx="20" ry="18" fill="white"/>
+    <circle cx="195" cy="108" r="2" fill="#FFD700"/>
+    <circle cx="205" cy="112" r="1.5" fill="#FFD700"/>
+    <circle cx="200" cy="118" r="2" fill="#FFD700"/>
+    <circle cx="197" cy="123" r="1.5" fill="#FFD700"/>
+    
+    <!-- Ring -->
+    <ellipse cx="240" cy="150" rx="20" ry="45" fill="#FFE5E5"/>
+    <ellipse cx="240" cy="125" rx="20" ry="15" fill="white"/>
+    <circle cx="235" cy="120" r="2" fill="#FFD700"/>
+    <circle cx="245" cy="123" r="1.5" fill="#FFD700"/>
+    <circle cx="240" cy="128" r="2" fill="#FFD700"/>
+    
+    <!-- Pinky -->
+    <ellipse cx="280" cy="180" rx="18" ry="38" fill="#FFE5E5"/>
+    <ellipse cx="280" cy="160" rx="18" ry="12" fill="white"/>
+    <circle cx="275" cy="157" r="1.5" fill="#FFD700"/>
+    <circle cx="285" cy="159" r="1.5" fill="#FFD700"/>
+    <circle cx="280" cy="163" r="2" fill="#FFD700"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="20" fill="#FF69B4" text-anchor="middle" font-weight="bold">French Tips with Glitter</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Ombre Sunset -->
+  <defs>
+    <linearGradient id="sunset1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B9D;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA07A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sunset2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF1493;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF69B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB6C1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#FFF0F3"/>
+  
+  <!-- Hand silhouette -->
+  <ellipse cx="200" cy="250" rx="80" ry="120" fill="#FFE0E0" opacity="0.3"/>
+  
+  <!-- Nails with ombre effect -->
+  <g id="nails">
+    <!-- Thumb -->
+    <ellipse cx="100" cy="200" rx="25" ry="40" fill="url(#sunset1)"/>
+    <ellipse cx="100" cy="200" rx="23" ry="38" fill="url(#sunset2)" opacity="0.6"/>
+    
+    <!-- Index -->
+    <ellipse cx="160" cy="150" rx="20" ry="45" fill="url(#sunset1)"/>
+    <ellipse cx="160" cy="150" rx="18" ry="43" fill="url(#sunset2)" opacity="0.6"/>
+    
+    <!-- Middle -->
+    <ellipse cx="200" cy="140" rx="20" ry="50" fill="url(#sunset1)"/>
+    <ellipse cx="200" cy="140" rx="18" ry="48" fill="url(#sunset2)" opacity="0.6"/>
+    
+    <!-- Ring -->
+    <ellipse cx="240" cy="150" rx="20" ry="45" fill="url(#sunset1)"/>
+    <ellipse cx="240" cy="150" rx="18" ry="43" fill="url(#sunset2)" opacity="0.6"/>
+    
+    <!-- Pinky -->
+    <ellipse cx="280" cy="180" rx="18" ry="38" fill="url(#sunset1)"/>
+    <ellipse cx="280" cy="180" rx="16" ry="36" fill="url(#sunset2)" opacity="0.6"/>
+  </g>
+  
+  <!-- Sparkles -->
+  <circle cx="120" cy="190" r="3" fill="#FFD700" opacity="0.8"/>
+  <circle cx="180" cy="140" r="2" fill="#FFD700" opacity="0.8"/>
+  <circle cx="220" cy="135" r="3" fill="#FFD700" opacity="0.8"/>
+  <circle cx="260" cy="155" r="2" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Title -->
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="20" fill="#FF69B4" text-anchor="middle" font-weight="bold">Ombre Sunset</text>
+</svg>

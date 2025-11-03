@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Quality Products Icon -->
+  <defs>
+    <linearGradient id="bottleGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF1493;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Nail polish bottle -->
+  <rect x="30" y="40" width="40" height="45" fill="url(#bottleGradient)" rx="5"/>
+  
+  <!-- Bottle cap -->
+  <rect x="35" y="30" width="30" height="12" fill="#FFB6C1" rx="3"/>
+  <ellipse cx="50" cy="27" rx="8" ry="12" fill="#FFB6C1"/>
+  
+  <!-- Shine effect -->
+  <rect x="42" y="45" width="8" height="35" fill="white" opacity="0.3" rx="2"/>
+  
+  <!-- Quality star badge -->
+  <g transform="translate(70, 25)">
+    <circle cx="0" cy="0" r="18" fill="#FFD700" stroke="#FF69B4" stroke-width="2"/>
+    <path d="M 0 -10 L 2.5 -2.5 L 10 0 L 2.5 2.5 L 0 10 L -2.5 2.5 L -10 0 L -2.5 -2.5 Z" fill="white"/>
+  </g>
+  
+  <!-- Sparkles -->
+  <circle cx="20" cy="60" r="2" fill="#FFD700"/>
+  <circle cx="85" cy="55" r="2" fill="#FFD700"/>
+  <circle cx="25" cy="80" r="2" fill="#FFD700"/>
+</svg>

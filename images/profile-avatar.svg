@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Alex Profile Avatar -->
+  <defs>
+    <linearGradient id="hairGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skinGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE5D9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFD4C4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="190" fill="#FFE4E8"/>
+  <circle cx="200" cy="200" r="170" fill="#FFF0F3"/>
+  
+  <!-- Decorative elements -->
+  <g opacity="0.3">
+    <circle cx="80" cy="100" r="15" fill="#FFB6C1"/>
+    <circle cx="320" cy="120" r="20" fill="#FF69B4"/>
+    <circle cx="90" cy="300" r="12" fill="#FFC9D9"/>
+    <circle cx="310" cy="280" r="18" fill="#FFB6C1"/>
+  </g>
+  
+  <!-- Shoulders/Body -->
+  <ellipse cx="200" cy="380" rx="120" ry="80" fill="#FFB6C1"/>
+  
+  <!-- Neck -->
+  <rect x="180" y="280" width="40" height="60" fill="url(#skinGradient)" rx="10"/>
+  
+  <!-- Face -->
+  <ellipse cx="200" cy="220" rx="80" ry="95" fill="url(#skinGradient)"/>
+  
+  <!-- Hair -->
+  <ellipse cx="200" cy="150" rx="90" ry="85" fill="url(#hairGradient)"/>
+  <ellipse cx="150" cy="180" rx="35" ry="70" fill="url(#hairGradient)"/>
+  <ellipse cx="250" cy="180" rx="35" ry="70" fill="url(#hairGradient)"/>
+  
+  <!-- Ears -->
+  <ellipse cx="130" cy="220" rx="15" ry="20" fill="url(#skinGradient)"/>
+  <ellipse cx="270" cy="220" rx="15" ry="20" fill="url(#skinGradient)"/>
+  
+  <!-- Earrings -->
+  <circle cx="130" cy="235" r="6" fill="#FFD700" stroke="#FF69B4" stroke-width="1"/>
+  <circle cx="270" cy="235" r="6" fill="#FFD700" stroke="#FF69B4" stroke-width="1"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="175" cy="210" rx="12" ry="15" fill="white"/>
+  <ellipse cx="225" cy="210" rx="12" ry="15" fill="white"/>
+  <circle cx="175" cy="212" r="8" fill="#654321"/>
+  <circle cx="225" cy="212" r="8" fill="#654321"/>
+  <circle cx="177" cy="210" r="4" fill="black"/>
+  <circle cx="227" cy="210" r="4" fill="black"/>
+  <circle cx="179" cy="209" r="2" fill="white"/>
+  <circle cx="229" cy="209" r="2" fill="white"/>
+  
+  <!-- Eyelashes -->
+  <path d="M 163 205 Q 160 200 163 198" stroke="#654321" stroke-width="2" fill="none"/>
+  <path d="M 187 205 Q 190 200 187 198" stroke="#654321" stroke-width="2" fill="none"/>
+  <path d="M 213 205 Q 210 200 213 198" stroke="#654321" stroke-width="2" fill="none"/>
+  <path d="M 237 205 Q 240 200 237 198" stroke="#654321" stroke-width="2" fill="none"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 155 195 Q 175 190 190 193" stroke="#654321" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 210 193 Q 225 190 245 195" stroke="#654321" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <ellipse cx="200" cy="235" rx="8" ry="12" fill="#FFD4C4" opacity="0.5"/>
+  
+  <!-- Smile -->
+  <path d="M 170 255 Q 200 270 230 255" stroke="#FF69B4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Blush -->
+  <ellipse cx="150" cy="240" rx="20" ry="12" fill="#FFB6C1" opacity="0.4"/>
+  <ellipse cx="250" cy="240" rx="20" ry="12" fill="#FFB6C1" opacity="0.4"/>
+  
+  <!-- Hand holding nail polish bottle (right side) -->
+  <g transform="translate(280, 320)">
+    <!-- Hand -->
+    <ellipse cx="0" cy="0" rx="20" ry="25" fill="url(#skinGradient)"/>
+    <!-- Nail polish bottle -->
+    <rect x="-10" y="-35" width="20" height="30" fill="#FF69B4" rx="3"/>
+    <rect x="-8" y="-38" width="16" height="5" fill="#FFB6C1"/>
+    <ellipse cx="0" cy="-40" rx="4" ry="8" fill="#FFB6C1"/>
+    <!-- Sparkles -->
+    <circle cx="-15" cy="-25" r="2" fill="#FFD700"/>
+    <circle cx="12" cy="-30" r="1.5" fill="#FFD700"/>
+  </g>
+  
+  <!-- Nail tools in corner -->
+  <g transform="translate(100, 320)" opacity="0.8">
+    <rect x="0" y="0" width="4" height="30" fill="#C0C0C0"/>
+    <ellipse cx="2" cy="32" rx="3" ry="2" fill="#C0C0C0"/>
+  </g>
+  
+  <!-- Hearts decoration -->
+  <g opacity="0.5">
+    <path d="M 70 200 C 70 195 65 190 60 190 C 55 190 50 195 50 200 C 50 195 45 190 40 190 C 35 190 30 195 30 200 C 30 210 50 220 50 220 C 50 220 70 210 70 200" fill="#FF69B4"/>
+    <path d="M 370 200 C 370 195 365 190 360 190 C 355 190 350 195 350 200 C 350 195 345 190 340 190 C 335 190 330 195 330 200 C 330 210 350 220 350 220 C 350 220 370 210 370 200" fill="#FF69B4"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="380" font-family="Arial, sans-serif" font-size="24" fill="#FF69B4" text-anchor="middle" font-weight="bold">Alex</text>
+  <text x="200" y="400" font-family="Arial, sans-serif" font-size="14" fill="#FFB6C1" text-anchor="middle">Nail Artist 💅</text>
+</svg>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nails by Alex - Professional Nail Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Nails by Alex</h1>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-tab="home">Home</a></li>
+                <li><a href="#portfolio" class="nav-link" data-tab="portfolio">Portfolio</a></li>
+                <li><a href="#about" class="nav-link" data-tab="about">About Me</a></li>
+                <li><a href="#book" class="nav-link" data-tab="book">Book with Me</a></li>
+                <li><a href="#services" class="nav-link" data-tab="services">Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Home Tab -->
+        <section id="home" class="tab-content active">
+            <div class="hero">
+                <h2>Welcome to Nails by Alex</h2>
+                <p class="hero-subtitle">Where Beautiful Nails Come to Life ✨</p>
+                <p>Experience professional nail care with a personal touch. Book your appointment today and let me pamper your nails!</p>
+                <a href="#book" class="cta-button" onclick="switchTab('book')">Book an Appointment</a>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <img src="images/icon-creative.svg" alt="Creative Designs" class="feature-icon">
+                    <h3>Creative Designs</h3>
+                    <p>Custom nail art tailored to your style</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/icon-quality.svg" alt="Quality Products" class="feature-icon">
+                    <h3>Quality Products</h3>
+                    <p>Premium products for lasting results</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/icon-relaxing.svg" alt="Relaxing Experience" class="feature-icon">
+                    <h3>Relaxing Experience</h3>
+                    <p>Enjoy a calming and luxurious session</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Tab -->
+        <section id="portfolio" class="tab-content">
+            <h2>My Work</h2>
+            <p class="section-description">Check out some of my recent nail designs and creations!</p>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/portfolio-1.svg" alt="French Tips with Glitter" class="portfolio-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/portfolio-2.svg" alt="Ombre Sunset" class="portfolio-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/portfolio-3.svg" alt="Floral Accent Nails" class="portfolio-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/portfolio-4.svg" alt="Geometric Patterns" class="portfolio-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/portfolio-5.svg" alt="Classic Red" class="portfolio-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/portfolio-6.svg" alt="Chrome Effect" class="portfolio-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Tab -->
+        <section id="about" class="tab-content">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/profile-avatar.svg" alt="Alex - Nail Artist" class="profile-avatar">
+                </div>
+                <div class="about-text">
+                    <h3>Hi, I'm Alex! 👋</h3>
+                    <p>Welcome to Nails by Alex! I'm a passionate nail technician dedicated to making your nails look absolutely stunning.</p>
+                    <p>With years of experience and a love for creativity, I specialize in everything from classic manicures to intricate nail art designs. Every client is unique, and I take pride in creating personalized nail experiences that reflect your individual style.</p>
+                    <p>Whether you're looking for elegant simplicity or bold artistic expression, I'm here to bring your nail vision to life!</p>
+                    <div class="credentials">
+                        <h4>Specialties:</h4>
+                        <ul>
+                            <li>Gel Polish Application</li>
+                            <li>Custom Nail Art</li>
+                            <li>Acrylic Extensions</li>
+                            <li>Natural Nail Care</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book with Me Tab -->
+        <section id="book" class="tab-content">
+            <h2>Book an Appointment</h2>
+            <p class="section-description">Fill out the form below and I'll get back to you shortly to confirm your appointment!</p>
+            
+            <form id="bookingForm" class="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Type *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service...</option>
+                        <option value="manicure">Classic Manicure</option>
+                        <option value="pedicure">Classic Pedicure</option>
+                        <option value="gel">Gel Polish</option>
+                        <option value="acrylic">Acrylic Extensions</option>
+                        <option value="nailart">Nail Art Design</option>
+                        <option value="combo">Manicure & Pedicure Combo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date1">Preferred Date & Time *</label>
+                    <input type="datetime-local" id="date1" name="date1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date2">Alternate Date & Time</label>
+                    <input type="datetime-local" id="date2" name="date2">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Notes</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any special requests or design ideas?"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Request Appointment</button>
+            </form>
+
+            <div id="formMessage" class="form-message"></div>
+        </section>
+
+        <!-- Services Tab -->
+        <section id="services" class="tab-content">
+            <h2>Services & Pricing</h2>
+            <p class="section-description">Explore my range of nail services designed to keep your nails healthy and beautiful!</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Classic Manicure</h3>
+                    <p class="price">$35</p>
+                    <p>Nail shaping, cuticle care, hand massage, and regular polish application.</p>
+                    <ul>
+                        <li>Duration: 45 minutes</li>
+                        <li>Perfect for natural nail care</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h3>Classic Pedicure</h3>
+                    <p class="price">$45</p>
+                    <p>Foot soak, nail shaping, cuticle care, exfoliation, foot massage, and polish.</p>
+                    <ul>
+                        <li>Duration: 60 minutes</li>
+                        <li>Relaxing and rejuvenating</li>
+                    </ul>
+                </div>
+
+                <div class="service-card featured">
+                    <h3>Gel Polish</h3>
+                    <p class="price">$50</p>
+                    <p>Long-lasting gel polish that stays chip-free for up to 3 weeks.</p>
+                    <ul>
+                        <li>Duration: 60 minutes</li>
+                        <li>Wide color selection</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h3>Acrylic Extensions</h3>
+                    <p class="price">$65+</p>
+                    <p>Custom acrylic nail extensions for length and strength.</p>
+                    <ul>
+                        <li>Duration: 90+ minutes</li>
+                        <li>Various shapes available</li>
+                    </ul>
+                </div>
+
+                <div class="service-card featured">
+                    <h3>Nail Art Design</h3>
+                    <p class="price">$15+</p>
+                    <p>Custom nail art and designs to express your unique style.</p>
+                    <ul>
+                        <li>Add-on service</li>
+                        <li>Price varies by complexity</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h3>Mani-Pedi Combo</h3>
+                    <p class="price">$70</p>
+                    <p>Complete manicure and pedicure package for full hand and foot care.</p>
+                    <ul>
+                        <li>Duration: 105 minutes</li>
+                        <li>Best value package</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Nails by Alex. All rights reserved.</p>
+        <p>✨ Making nails beautiful, one appointment at a time ✨</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
