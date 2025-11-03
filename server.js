@@ -24,6 +24,10 @@ const transporter = nodemailer.createTransport({
     }
 });
 
+// Log email configuration on startup
+console.log('Email configured for:', process.env.EMAIL_USER);
+console.log('App password length:', process.env.EMAIL_PASSWORD ? process.env.EMAIL_PASSWORD.length : 0);
+
 // Format date for display
 function formatDate(dateString) {
     const options = { 
@@ -100,12 +104,21 @@ app.post('/api/book', async (req, res) => {
             </div>
         `;
 
-        await transporter.sendMail({
-            from: process.env.EMAIL_USER,
-            to: 'alex.kaulfuss3@gmail.com',
-            subject: `New Booking Request from ${name}`,
-            html: adminEmailHtml
-        });
+        // Send email to Admin
+        const adminEmail = process.env.ADMIN_EMAIL || 'alex.kaulfuss3@gmail.com';
+        try {
+            console.log(`Sending admin email to ${adminEmail}...`);
+            await transporter.sendMail({
+                from: `"Nails by Alex Bookings" <${process.env.EMAIL_USER}>`,
+                to: adminEmail,
+                subject: `💅 NEW BOOKING: ${name} - ${service}`,
+                html: adminEmailHtml
+            });
+            console.log(`✓ Admin email sent successfully to ${adminEmail}`);
+        } catch (emailError) {
+            console.error('✗ Failed to send admin email:', emailError);
+            throw emailError; // Re-throw to stop the process
+        }
 
         // Send confirmation email to customer
         const customerEmailHtml = `
@@ -132,12 +145,20 @@ app.post('/api/book', async (req, res) => {
             </div>
         `;
 
-        await transporter.sendMail({
-            from: process.env.EMAIL_USER,
-            to: email,
-            subject: 'Booking Request Received - Nails by Alex',
-            html: customerEmailHtml
-        });
+        // Send customer confirmation
+        try {
+            console.log(`Sending customer email to ${email}...`);
+            await transporter.sendMail({
+                from: `"Nails by Alex" <${process.env.EMAIL_USER}>`,
+                to: email,
+                subject: '💅 Booking Request Received - Nails by Alex',
+                html: customerEmailHtml
+            });
+            console.log(`✓ Customer email sent successfully to ${email}`);
+        } catch (emailError) {
+            console.error('✗ Failed to send customer email:', emailError);
+            // Continue anyway since admin email was sent
+        }
 
         res.json({ success: true, bookingId });
     } catch (error) {
@@ -219,9 +240,9 @@ app.get('/api/approve/:bookingId', async (req, res) => {
         `;
 
         await transporter.sendMail({
-            from: process.env.EMAIL_USER,
+            from: `"Nails by Alex" <${process.env.EMAIL_USER}>`,
             to: booking.email,
-            subject: 'Appointment Confirmed - Nails by Alex',
+            subject: '✅ Appointment Confirmed - Nails by Alex',
             html: confirmationEmailHtml
         });
 
@@ -321,9 +342,9 @@ app.get('/api/reject/:bookingId', async (req, res) => {
         `;
 
         await transporter.sendMail({
-            from: process.env.EMAIL_USER,
+            from: `"Nails by Alex" <${process.env.EMAIL_USER}>`,
             to: booking.email,
-            subject: 'Booking Update - Nails by Alex',
+            subject: '📅 Booking Update - Nails by Alex',
             html: rejectionEmailHtml
         });
 

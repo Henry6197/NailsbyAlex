@@ -29,6 +29,7 @@ npm install
 2. Edit `.env` and add your email credentials:
    - **EMAIL_USER**: Your Gmail address (e.g., alex.kaulfuss3@gmail.com)
    - **EMAIL_PASSWORD**: Your Gmail App Password (see instructions below)
+   - **ADMIN_EMAIL**: Email that receives booking notifications (can be different to avoid self-filtering)
    - **BASE_URL**: Your website URL (for local testing, use http://localhost:3000)
 
 #### Getting a Gmail App Password:
@@ -63,7 +64,7 @@ http://localhost:3000
 ### Booking Process:
 
 1. **Customer submits booking** via the "Book with Me" form
-2. **You receive an email** at alex.kaulfuss3@gmail.com with:
+2. **You receive an email** at your ADMIN_EMAIL address with:
    - Customer details
    - Requested date/time
    - Service type
